@@ -1,0 +1,492 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* SVG Icons */
+.icon {
+  width: 16px;
+  height: 16px;
+  fill: #e4002b;
+}
+
+.user-icon {
+  fill: #111;
+}
+
+/* Location Bar */
+.location-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px;
+  border-bottom: 1px solid #e5e5e5;
+  font-size: 14px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  background-color: #fff;
+}
+
+.set-location {
+  margin-left: 15px;
+  padding: 6px 16px;
+  background-color: #111;
+  color: #fff;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+/* Header */
+.header {
+  width: 100vw;
+  height: 15vh;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 120px;
+  border-bottom: 1px solid #e5e5e5;
+  position: fixed;
+  top: 44px;
+  left: 0;
+  z-index: 999;
+  background-color: #fff;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.logo {
+  width: 70px;
+}
+
+nav a {
+  margin-right: 25px;
+  text-decoration: none;
+  color: #111;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+/* Right Section */
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.signin {
+  text-decoration: none;
+  color: #111;
+  font-weight: 600;
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.bucket {
+  position: relative;
+}
+
+.bucket img {
+  width: 35px;
+}
+
+.bucket span {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  background-color: #e4002b;
+  color: #fff;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  font-size: 11px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Order Banner */
+.order-banner {
+  height: 10vh;
+  background-color: #1c1f22;
+  color: #fff;
+  padding: 22px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  margin-top: -10vh;
+}
+
+.order-banner p {
+  font-size: 14px;
+  font-weight: bolder;
+}
+
+.start-order {
+  background-color: #e4002b;
+  color: #fff;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 30px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.start-order:hover {
+  background-color: #c30025;
+}
+body {
+  padding-top: calc(44px + 15vh + 10vh);
+}
+
+body {
+  background-color: #fff;
+}
+
+/* ---------------------------------------------------- */
+
+.browse-section {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  padding: 50px 120px;
+}
+
+/* Heading */
+.browse-section h2 {
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+}
+
+/* Line */
+.divider {
+  flex: 1;
+  height: 2px;
+  background-color: #e5e5e5;
+}
+
+/* -------------------------------------------------------- */
+#menu-items {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+#outer-top {
+  width: 88vw;
+  height: 84vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.outer-side{
+  width: 46%;
+  height: 100%;
+  margin: 10px;
+}
+#left-inner-top{
+  width: 100%;
+  height: 76%;
+  background-image: url(./assets/kfc_all_in_one.webp);
+  background-size: cover;
+  background-position: center;
+}
+#left-inner-bottom{
+  height: 24%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(233, 232, 232, 0.627);
+  font-size: large;
+  font-weight: bold;
+}
+#top-right{
+  display: flex;
+  flex-wrap: wrap;
+}
+.food-card{
+  width: 280px;
+  height: 280px;
+  background-color: rgba(233, 232, 232, 0.627);
+  margin: 0px 10px 4px 10px;
+}
+.food-card img{
+  width: 100%;
+  height: 70%;
+  object-fit: cover;
+}
+.food-card h3{
+  padding-top: 20px;
+  text-align: center;
+  font-weight: 600;
+  margin-top: 5px;
+}
+.menu-container{
+  width: 80vw;
+  height: 40vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 20px 0px;
+}
+.food-banner{
+  width: 60vw;
+  height: 300px;
+  
+  margin: 20px 0px;
+}
+.food-banner img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+/* ---------------------------------------------------------- */
+#order-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.offer-section {
+  width: 80vw;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.red-bars {
+  display: flex;
+  gap: 6px;
+}
+
+.red-bars span {
+  width: 16px;
+  height: 36px;
+  background-color: #e4002b;
+}
+
+.offer-section h2 {
+  font-size: 32px;
+  font-weight: 900;
+  color: #000000;
+  letter-spacing: 0.5px;
+}
+/* ------------------------------------ */
+/* #Scrollbar-items{
+  width: 88vw;
+  height: 350px;
+  overflow-x: scroll;
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+} */
+
+.offers-section {
+  width: 100%;
+}
+
+.offers-container {
+  display: flex;
+  gap: 25px;
+  overflow-x: scroll;
+  padding-bottom: 20px;
+  scroll-behavior: smooth;
+}
+
+.offers-container::-webkit-scrollbar {
+  height: 8px;
+}
+
+.offers-container::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 10px;
+}
+
+.offer-card {
+  min-width: 300px;
+  height: 72vh;
+  background: #faf8f4;
+  border-radius: 10px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+  overflow: hidden;
+}
+
+.offer-image {
+  height: 52%;
+  /* background: #e4002b; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.offer-image img {
+  width: 100%;
+  height: 100%;
+  /* object-fit: cover; */
+}
+
+.offer-content {
+  padding: 20px;
+  text-align: center;
+}
+
+.offer-content h3 {
+  font-size: 18px;
+  font-weight: bolder;
+  margin-bottom: 30px;
+}
+
+.offer-content p {
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+
+.offer-content a {
+  display: inline-block;
+  font-size: 14px;
+  margin-bottom: 30px;
+  color: #000;
+}
+
+.offer-content button {
+  width: 90%;
+  padding: 12px;
+  background: black;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.offer-content button:hover {
+  background: #333;
+}
+
+.offer-card.faded {
+  opacity: 0.5;
+}
+
+.offer-card button:disabled {
+  background: gray;
+  cursor: not-allowed;
+}
+
+
+/* ------------------------------------------------- */
+/* Footer */
+.footer {
+  width: 100%;
+  height: 50vh;
+  background-color: #1c1f22;
+  color: #fff;
+  padding: 60px 100px 25px;
+}
+
+/* Top Section */
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+/* Logo */
+.footer-logo img {
+  width: 70px;
+}
+
+/* Columns */
+.footer-column {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footer-column h4 {
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+
+.footer-column a {
+  color: #cfcfcf;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.footer-column a:hover {
+  color: #fff;
+}
+
+/* Find KFC */
+.footer-find {
+  display: flex;
+  align-items: start;
+  gap: 6px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.pin {
+  color: #e4002b;
+}
+
+/* App Buttons */
+.footer-apps {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.footer-apps img {
+  width: 150px;
+  cursor: pointer;
+}
+
+/* Bottom */
+.footer-bottom {
+  margin-top: 50px;
+  border-top: 1px solid #333;
+  padding-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-bottom p {
+  font-size: 13px;
+  color: #bdbdbd;
+  padding-left: 400px;
+}
+
+/* Social Icons */
+.social-icons {
+  display: flex;
+  gap: 15px;
+}
+
+.social-icons span {
+  width: 34px;
+  height: 34px;
+  border: 1px solid #555;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
